@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{453D73CE-1546-4277-A965-D4C8F65EE1DB}|src\\Courier.Api\\Courier.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\courier.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453D73CE-1546-4277-A965-D4C8F65EE1DB}|src\\Courier.Api\\Courier.Api.csproj|solutionrelative:src\\courier.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D5FB56-E20F-4561-BE60-4A923CCD236B}|src\\Receiver.Api\\Receiver.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\receiver.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6D5FB56-E20F-4561-BE60-4A923CCD236B}|src\\Receiver.Api\\Receiver.Api.csproj|solutionrelative:src\\receiver.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D5FB56-E20F-4561-BE60-4A923CCD236B}|src\\Receiver.Api\\Receiver.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\receiver.api\\receivereventconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6D5FB56-E20F-4561-BE60-4A923CCD236B}|src\\Receiver.Api\\Receiver.Api.csproj|solutionrelative:src\\receiver.api\\receivereventconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D5FB56-E20F-4561-BE60-4A923CCD236B}|src\\Receiver.Api\\Receiver.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\receiver.api\\receiverdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6D5FB56-E20F-4561-BE60-4A923CCD236B}|src\\Receiver.Api\\Receiver.Api.csproj|solutionrelative:src\\receiver.api\\receiverdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D2C369-48E3-4ED0-94F8-FD31F5F4B336}|src\\Sender.Api\\Sender.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\sender.api\\demodataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6D2C369-48E3-4ED0-94F8-FD31F5F4B336}|src\\Sender.Api\\Sender.Api.csproj|solutionrelative:src\\sender.api\\demodataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D2C369-48E3-4ED0-94F8-FD31F5F4B336}|src\\Sender.Api\\Sender.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\sender.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6D2C369-48E3-4ED0-94F8-FD31F5F4B336}|src\\Sender.Api\\Sender.Api.csproj|solutionrelative:src\\sender.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453D73CE-1546-4277-A965-D4C8F65EE1DB}|src\\Courier.Api\\Courier.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\courier.api\\couriereventconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453D73CE-1546-4277-A965-D4C8F65EE1DB}|src\\Courier.Api\\Courier.Api.csproj|solutionrelative:src\\courier.api\\couriereventconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453D73CE-1546-4277-A965-D4C8F65EE1DB}|src\\Courier.Api\\Courier.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\courier.api\\courierdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453D73CE-1546-4277-A965-D4C8F65EE1DB}|src\\Courier.Api\\Courier.Api.csproj|solutionrelative:src\\courier.api\\courierdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C84BF1-0A6D-4623-A647-63213479059D}|src\\Shared\\Shared.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\shared\\kafka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C84BF1-0A6D-4623-A647-63213479059D}|src\\Shared\\Shared.csproj|solutionrelative:src\\shared\\kafka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C84BF1-0A6D-4623-A647-63213479059D}|src\\Shared\\Shared.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\shared\\shipmentevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C84BF1-0A6D-4623-A647-63213479059D}|src\\Shared\\Shared.csproj|solutionrelative:src\\shared\\shipmentevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D2C369-48E3-4ED0-94F8-FD31F5F4B336}|src\\Sender.Api\\Sender.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\sender.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C6D2C369-48E3-4ED0-94F8-FD31F5F4B336}|src\\Sender.Api\\Sender.Api.csproj|solutionrelative:src\\sender.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D5FB56-E20F-4561-BE60-4A923CCD236B}|src\\Receiver.Api\\Receiver.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\receiver.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6D5FB56-E20F-4561-BE60-4A923CCD236B}|src\\Receiver.Api\\Receiver.Api.csproj|solutionrelative:src\\receiver.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453D73CE-1546-4277-A965-D4C8F65EE1DB}|src\\Courier.Api\\Courier.Api.csproj|c:\\users\\uckak\\downloads\\couriersystem\\couriersystem\\src\\courier.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{453D73CE-1546-4277-A965-D4C8F65EE1DB}|src\\Courier.Api\\Courier.Api.csproj|solutionrelative:src\\courier.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReceiverEventConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Receiver.Api\\ReceiverEventConsumer.cs",
+              "RelativeDocumentMoniker": "src\\Receiver.Api\\ReceiverEventConsumer.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Receiver.Api\\ReceiverEventConsumer.cs",
+              "RelativeToolTip": "src\\Receiver.Api\\ReceiverEventConsumer.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T03:29:28.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReceiverDb.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Receiver.Api\\ReceiverDb.cs",
+              "RelativeDocumentMoniker": "src\\Receiver.Api\\ReceiverDb.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Receiver.Api\\ReceiverDb.cs",
+              "RelativeToolTip": "src\\Receiver.Api\\ReceiverDb.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAA1wAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T03:27:55.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Receiver.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Receiver.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Receiver.Api\\Program.cs",
+              "RelativeToolTip": "src\\Receiver.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T03:27:13.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Sender.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Sender.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Sender.Api\\Program.cs",
+              "RelativeToolTip": "src\\Sender.Api\\Program.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T03:22:42.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Courier.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Courier.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Courier.Api\\Program.cs",
+              "RelativeToolTip": "src\\Courier.Api\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAqwA4AAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T02:07:48.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourierDb.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Courier.Api\\CourierDb.cs",
+              "RelativeDocumentMoniker": "src\\Courier.Api\\CourierDb.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Courier.Api\\CourierDb.cs",
+              "RelativeToolTip": "src\\Courier.Api\\CourierDb.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T02:05:07.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourierEventConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Courier.Api\\CourierEventConsumer.cs",
+              "RelativeDocumentMoniker": "src\\Courier.Api\\CourierEventConsumer.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Courier.Api\\CourierEventConsumer.cs",
+              "RelativeToolTip": "src\\Courier.Api\\CourierEventConsumer.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAYwAcAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T01:55:34.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Kafka.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Shared\\Kafka.cs",
+              "RelativeDocumentMoniker": "src\\Shared\\Kafka.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Shared\\Kafka.cs",
+              "RelativeToolTip": "src\\Shared\\Kafka.cs",
+              "ViewState": "AQIAAGEAAAAAAAAAAAAcwG0AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T01:06:06.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShipmentEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Shared\\ShipmentEvent.cs",
+              "RelativeDocumentMoniker": "src\\Shared\\ShipmentEvent.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Shared\\ShipmentEvent.cs",
+              "RelativeToolTip": "src\\Shared\\ShipmentEvent.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:56:36.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Sender.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\Sender.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Sender.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\Sender.Api\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-14T12:56:30.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DemoDataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Sender.Api\\DemoDataSeeder.cs",
+              "RelativeDocumentMoniker": "src\\Sender.Api\\DemoDataSeeder.cs",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Sender.Api\\DemoDataSeeder.cs",
+              "RelativeToolTip": "src\\Sender.Api\\DemoDataSeeder.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T23:52:28.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Receiver.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\Receiver.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Receiver.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\Receiver.Api\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-14T12:56:24.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Courier.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\Courier.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Uckak\\Downloads\\CourierSystem\\CourierSystem\\src\\Courier.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\Courier.Api\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-14T12:55:42.791Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
